@@ -123,7 +123,7 @@ const HomePage = () => {
     const [open, setOpen] = useState(false);
     const [scrolled, setScrolled] = useState(false);
     const [activeArticle, setActiveArticle] = useState(null);
-    const [articles, setArticles] = useState(initialArticles);
+    const [articles, setArticles] = useState(STATIC_ARTICLES);
 
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 20);
