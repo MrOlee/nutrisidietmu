@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nutrisidietmu.vercel.app/sitemap.xml
