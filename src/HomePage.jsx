@@ -278,6 +278,186 @@ Apakah ibu hamil boleh minum kopi? Kafein sebaiknya dibatasi selama kehamilan, j
 Artikel ini bersifat edukasi umum dan bukan pengganti pemeriksaan kehamilan. Setiap kehamilan berbeda, jadi ikuti anjuran dokter kandungan dan bidan Anda, terutama bila ada anemia, diabetes, atau hipertensi dalam kehamilan.`,
         cat: 'Ibu & Anak', read: '8 menit baca', img: IMG.berries,
     },
+    {
+        title: 'Resep Menu Diet Diabetes: 3 Masakan Rumahan Rendah Indeks Glikemik',
+        excerpt: 'Tiga resep rumahan ramah gula darah: nasi merah ayam panggang, tumis tempe buncis, dan sup ikan sayur. Lengkap dengan bahan, langkah memasak, dan perkiraan gizi per porsi.',
+        content: `Mengatur makan untuk diabetes sering terasa seperti daftar larangan panjang, padahal kuncinya lebih sederhana: memilih sumber karbohidrat yang dicerna lebih lambat, menyeimbangkannya dengan protein dan serat, serta menjaga porsi tetap konsisten dari hari ke hari. Indeks glikemik menggambarkan seberapa cepat makanan berkarbohidrat menaikkan gula darah; makanan berserat tinggi dan minim proses umumnya naik lebih perlahan. Artikel ini memberi tiga resep rumahan yang memakai bahan pasar yang mudah ditemukan, tanpa gula tambahan dan tanpa teknik masak yang rumit, supaya pola makan ramah diabetes bisa dipertahankan dalam jangka panjang.
+
+### Prinsip Dasar Menu Ramah Diabetes
+
+Pedoman umum pengelolaan diabetes menekankan pola makan seimbang, bukan diet ekstrem tanpa karbohidrat. Karbohidrat tetap dibutuhkan sebagai sumber energi, tetapi jenis dan porsinya diatur: utamakan karbohidrat kompleks seperti nasi merah, ubi, jagung, dan kacang-kacangan, batasi gula tambahan dari minuman manis, kue, dan saus manis, serta perbanyak sayur nontepung. Mengombinasikan karbohidrat dengan protein dan sedikit lemak sehat dalam satu piring membantu memperlambat kenaikan gula darah setelah makan. Cara memasak juga berpengaruh: merebus, mengukus, memanggang, dan menumis dengan sedikit minyak lebih dianjurkan daripada menggoreng dalam minyak banyak. Terakhir, jadwal makan yang teratur membantu kerja obat dan insulin lebih mudah diprediksi, jadi usahakan tidak melewatkan makan utama.
+
+### Resep 1: Nasi Merah Ayam Panggang Bumbu Kuning
+
+Bahan untuk 2 porsi: 150 gram beras merah, 200 gram dada ayam tanpa kulit, 2 siung bawang putih, 3 butir bawang merah, 1 ruas kunyit, 1 batang serai, 1 lembar daun salam, setengah sendok teh garam, seperempat sendok teh merica, 1 sendok teh minyak, dan lalapan timun serta tomat. Cara membuat: masak beras merah dengan air lebih banyak dari nasi putih hingga pulen. Haluskan bawang, kunyit, dan merica, tumis sebentar dengan minyak, masukkan serai dan daun salam, lalu lumuri ayam dan diamkan sekitar 20 menit. Panggang ayam di teflon antilengket atau oven hingga matang dan kecokelatan, iris, lalu sajikan di atas nasi merah bersama lalapan. Perkiraan gizi per porsi: energi sekitar 450 kkal, protein sekitar 32 gram, karbohidrat sekitar 55 gram, serat sekitar 5 gram. Angka ini perkiraan dan berubah mengikuti ukuran bahan serta banyaknya minyak.
+
+### Resep 2: Tumis Tempe Buncis Cabai Hijau
+
+Bahan untuk 2 porsi: 150 gram tempe, 150 gram buncis, 4 buah cabai hijau besar, 3 siung bawang putih, 4 butir bawang merah, 1 sendok makan kecap manis rendah gula bila ada atau kecap biasa dalam jumlah kecil, setengah sendok teh garam, dan 1 sendok makan minyak. Cara membuat: potong tempe dadu, panggang atau sangrai di teflon hingga permukaannya kering dan sedikit kecokelatan agar tidak menyerap banyak minyak. Tumis bawang dan cabai hingga harum, masukkan buncis yang sudah diiris serong, tambahkan sedikit air, lalu masukkan tempe, garam, dan kecap. Masak sebentar saja supaya buncis tetap renyah dan warnanya hijau. Sajikan dengan nasi merah atau ubi rebus porsi sedang. Perkiraan gizi per porsi lauknya saja: energi sekitar 230 kkal, protein sekitar 15 gram, karbohidrat sekitar 16 gram, serat sekitar 6 gram. Tempe memberi protein nabati dan serat yang membantu rasa kenyang lebih lama.
+
+### Resep 3: Sup Ikan Sayur Asam Segar
+
+Bahan untuk 2 porsi: 250 gram ikan kembung atau ikan tongkol segar, 1 buah wortel, 100 gram kembang kol, 1 buah tomat, 2 batang daun bawang, 3 siung bawang putih, 4 butir bawang merah, 1 ruas jahe, 1 batang serai, 2 lembar daun jeruk, air jeruk nipis, garam secukupnya, dan 700 mililiter air. Cara membuat: rebus air bersama bawang, jahe, serai, dan daun jeruk hingga harum. Masukkan wortel dan kembang kol, masak hingga setengah empuk, lalu masukkan ikan dan tomat. Masak dengan api sedang sampai ikan matang, bumbui garam, dan akhiri dengan perasan jeruk nipis serta irisan daun bawang. Kuah bening tanpa santan membuat sup ini ringan, sementara sayurnya menambah volume dan serat tanpa menambah banyak energi. Perkiraan gizi per porsi: energi sekitar 260 kkal, protein sekitar 28 gram, karbohidrat sekitar 10 gram, serat sekitar 3 gram.
+
+### Tips Belanja dan Meal Prep
+
+Belanja mingguan lebih mudah bila bahan pokoknya tetap: beras merah atau ubi, ayam tanpa kulit, ikan segar, tempe, tahu, telur, dan sayur musiman yang murah. Di akhir pekan, Anda bisa memasak nasi merah untuk dua sampai tiga hari, memarinasi ayam dalam beberapa kantong bumbu berbeda, dan memotong sayur keras seperti wortel dan buncis agar tinggal dimasak. Simpan lauk matang di kulkas dalam wadah tertutup dan panaskan hingga benar-benar panas sebelum dimakan. Untuk camilan, siapkan buah utuh, kacang rebus, atau yogurt tanpa gula tambahan, dan biasakan membaca label kemasan untuk melihat kandungan gula serta karbohidrat total per sajian. Sebagai titik awal, Anda dapat memperkirakan kebutuhan energi dan zat gizi harian dengan kalkulator di situs ini, lalu menyesuaikannya dengan kondisi Anda. Bagi mahasiswa gizi dan kesehatan masyarakat yang sedang menyusun skripsi atau mengolah data penelitian, halaman Akar Tuntas di situs ini menjelaskan layanan pendampingan yang tersedia.
+
+### Penutup
+
+Tiga resep di atas menunjukkan bahwa menu diabetes tidak harus hambar atau mahal: kuncinya ada pada pilihan karbohidrat, keseimbangan protein dan serat, serta porsi yang konsisten. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Intervensi gizi untuk pasien diabetes perlu pendampingan tenaga kesehatan, terutama bila Anda memakai obat penurun gula darah atau insulin, memiliki penyakit ginjal, atau sedang hamil, karena kebutuhan karbohidrat dan target gula darah setiap orang berbeda. Jangan menghentikan atau mengubah dosis obat berdasarkan artikel ini.`,
+        cat: 'Gizi Klinis', read: '8 menit baca', img: IMG.grains,
+    },
+    {
+        title: 'Resep Rendah Garam untuk Hipertensi: Masakan DASH yang Tetap Gurih',
+        excerpt: 'Pola makan DASH menekankan sayur, buah, biji-bijian utuh, dan protein rendah lemak dengan garam terbatas. Berikut tiga resep rendah garam yang tetap gurih berkat rempah, asam, dan teknik masak yang tepat.',
+        content: `Banyak orang mengira makanan untuk tekanan darah tinggi pasti hambar. Padahal, rasa gurih tidak hanya datang dari garam: bawang, rempah, cabai, jeruk nipis, tomat, jamur, dan proses memanggang atau menumis hingga kecokelatan semuanya membangun rasa. Pola makan DASH, yang banyak dirujuk dalam pedoman umum hipertensi, menekankan sayur dan buah dalam jumlah besar, biji-bijian utuh, susu rendah lemak, ikan, unggas, dan kacang-kacangan, sambil membatasi garam, daging merah berlemak, dan makanan olahan. Tiga resep berikut menerapkan prinsip itu dengan bahan rumahan Indonesia.
+
+### Prinsip Rendah Garam ala DASH
+
+Anjuran umum yang sering dikutip dari WHO adalah membatasi garam kurang dari 5 gram per hari, kira-kira setara satu sendok teh garam dapur untuk seluruh makanan sehari, termasuk garam yang tersembunyi di kecap, saus, makanan kemasan, dan makanan warung. Karena itu, langkah terbesar biasanya bukan menghilangkan garam masakan rumah sama sekali, melainkan mengurangi makanan olahan dan bumbu instan yang sangat asin. Di dapur, kurangi garam secara bertahap agar lidah beradaptasi, ganti sebagian rasa asin dengan asam dari jeruk nipis atau belimbing wuluh, pedas dari cabai, dan aroma rempah seperti ketumbar, kunyit, lengkuas, dan daun jeruk. Kalium dari buah, sayur, dan kacang-kacangan juga menjadi bagian penting pola DASH, tetapi orang dengan gangguan ginjal harus berhati-hati dan berkonsultasi dulu sebelum menaikkan asupan kalium.
+
+### Resep 1: Ayam Panggang Rempah Tanpa Kulit
+
+Bahan untuk 2 porsi: 250 gram dada atau paha ayam tanpa kulit, 4 siung bawang putih, 5 butir bawang merah, 1 sendok teh ketumbar bubuk, setengah sendok teh kunyit bubuk, seperempat sendok teh merica, setengah sendok teh garam, 1 sendok teh minyak, dan perasan jeruk nipis. Cara membuat: haluskan bawang dan rempah, campur dengan minyak dan jeruk nipis, lumuri ayam, lalu diamkan minimal 30 menit di kulkas. Panggang di oven atau teflon dengan api sedang hingga matang dan permukaannya kecokelatan; proses pencokelatan inilah yang memberi rasa gurih dalam tanpa tambahan garam. Sajikan dengan nasi merah dan tumis sayur. Perkiraan gizi per porsi: energi sekitar 280 kkal, protein sekitar 36 gram, natrium perkiraan 350 miligram bergantung garam yang dipakai. Angka tersebut perkiraan, bukan hasil analisis laboratorium.
+
+### Resep 2: Sayur Bening Bayam Jagung dan Tempe Kukus
+
+Bahan untuk 2 porsi: 2 ikat bayam, 1 buah jagung manis dipotong, 1 buah wortel, 150 gram tempe, 3 siung bawang putih, 4 butir bawang merah, 1 ruas temu kunci atau jahe, setengah sendok teh garam, dan 800 mililiter air. Cara membuat: rebus air bersama bawang dan temu kunci, masukkan jagung dan wortel hingga empuk, lalu masukkan bayam terakhir dan masak sebentar saja agar warnanya tetap hijau dan gizinya terjaga. Tempe cukup dikukus lalu disajikan dengan sambal tomat segar tanpa terasi berlebihan: tomat dan cabai direbus, diulek dengan sedikit garam dan jeruk limau. Jagung memberi rasa manis alami yang menyeimbangkan sedikitnya garam. Perkiraan gizi per porsi: energi sekitar 300 kkal, protein sekitar 16 gram, serat sekitar 7 gram, natrium perkiraan 400 miligram.
+
+### Resep 3: Ikan Kembung Bakar Sambal Dabu-Dabu
+
+Bahan untuk 2 porsi: 2 ekor ikan kembung ukuran sedang, 1 buah jeruk nipis, setengah sendok teh garam, 5 butir bawang merah, 2 buah tomat, 6 buah cabai rawit, 1 batang daun bawang, dan 1 sendok teh minyak panas. Cara membuat: lumuri ikan dengan jeruk nipis dan garam, diamkan 15 menit, lalu bakar atau panggang hingga matang. Untuk sambal dabu-dabu, iris bawang merah, tomat, cabai, dan daun bawang, campur dengan perasan jeruk nipis, lalu siram minyak panas secukupnya. Sambal segar yang asam dan pedas membuat ikan terasa kaya rasa walau garamnya sedikit. Sajikan dengan nasi dan lalapan. Perkiraan gizi per porsi: energi sekitar 320 kkal, protein sekitar 30 gram, lemak sekitar 16 gram yang sebagian besar berasal dari ikan berlemak, natrium perkiraan 380 miligram.
+
+### Tips Belanja dan Meal Prep
+
+Fokuskan belanja pada bahan segar: ayam tanpa kulit, ikan, tempe, tahu, telur, sayur hijau, wortel, jagung, tomat, dan buah musiman. Batasi stok sosis, nugget, kornet, ikan asin, dan bumbu instan karena natriumnya tinggi dan sulit dikendalikan. Buat campuran bumbu kering sendiri dari ketumbar, kunyit, merica, dan bawang bubuk tanpa garam agar memasak tetap cepat. Marinasi ayam dan ikan dalam porsi sekali masak, simpan di freezer, dan cairkan di kulkas semalam sebelumnya. Saat makan di luar, minta masakan dibuat dengan garam dan kecap lebih sedikit, serta pisahkan sambal dan saus agar Anda yang mengatur jumlahnya. Sebagai titik awal, Anda dapat memperkirakan kebutuhan energi dan zat gizi harian dengan kalkulator di situs ini, lalu menyesuaikannya dengan kondisi Anda. Bagi mahasiswa gizi dan kesehatan masyarakat yang sedang menyusun skripsi atau mengolah data penelitian, halaman Akar Tuntas di situs ini menjelaskan layanan pendampingan yang tersedia.
+
+### Penutup
+
+Rendah garam bukan berarti rendah rasa; rempah, asam, pedas, dan teknik memanggang adalah senjata utamanya. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Intervensi gizi untuk pasien hipertensi perlu pendampingan tenaga kesehatan, terutama bila tekanan darah belum terkendali, Anda memakai obat antihipertensi, atau memiliki penyakit ginjal, jantung, maupun diabetes. Jangan menghentikan atau mengubah obat tekanan darah berdasarkan artikel ini, dan tetap pantau tekanan darah sesuai anjuran dokter.`,
+        cat: 'Gizi Klinis', read: '8 menit baca', img: IMG.mealprep,
+    },
+    {
+        title: 'Resep Diet Kolesterol: Menu Ikan dan Sayur Rendah Lemak Jenuh',
+        excerpt: 'Menurunkan kolesterol lebih efektif dengan mengurangi lemak jenuh dan menambah serat larut. Tiga resep ikan dan sayur berikut praktis, mengenyangkan, dan memakai bahan yang mudah didapat.',
+        content: `Ketika hasil laboratorium menunjukkan kolesterol LDL tinggi, pertanyaan pertama biasanya makanan apa yang harus dihindari. Jawaban yang lebih membantu adalah pola makan apa yang perlu dibangun: lebih sedikit lemak jenuh dari daging berlemak, kulit ayam, jeroan, mentega, dan gorengan, serta lebih banyak serat larut dari oat, kacang-kacangan, buah, dan sayur. Ikan berlemak seperti kembung, tongkol, dan sarden juga dianjurkan dalam pedoman umum kesehatan jantung karena kandungan lemak omega-3-nya. Tiga resep berikut menerjemahkan prinsip itu menjadi masakan sehari-hari.
+
+### Prinsip Diet Rendah Lemak Jenuh
+
+Lemak jenuh adalah pendorong utama kenaikan kolesterol LDL dari sisi makanan, sehingga target pertamanya adalah mengganti sumber lemak, bukan menghilangkan lemak sama sekali. Ganti mentega dan minyak berlebih dengan minyak nabati dalam jumlah wajar, pilih ayam tanpa kulit dan daging tanpa lemak terlihat, serta batasi santan kental, keju berlemak, dan makanan yang digoreng rendam. Serat larut membantu mengikat sebagian kolesterol di saluran cerna; sumbernya antara lain oat, kacang merah, lentil, apel, jeruk, dan sayur seperti wortel dan okra. Cara memasak yang dianjurkan adalah memanggang, mengukus, merebus, dan menumis cepat dengan sedikit minyak. Aktivitas fisik teratur dan berhenti merokok juga merupakan bagian dari pengelolaan kolesterol secara menyeluruh.
+
+### Resep 1: Pepes Ikan Kembung Kemangi
+
+Bahan untuk 2 porsi: 2 ekor ikan kembung, 1 ikat kemangi, 2 buah tomat, 5 butir bawang merah, 3 siung bawang putih, 4 buah cabai merah, 1 ruas kunyit, 1 batang serai, 2 lembar daun salam, setengah sendok teh garam, dan daun pisang untuk membungkus. Cara membuat: haluskan bawang, cabai, dan kunyit, lumuri ikan, lalu bungkus bersama kemangi, tomat, serai, dan daun salam. Kukus sekitar 25 menit hingga matang, lalu bakar sebentar di atas teflon agar aromanya keluar. Pepes matang tanpa minyak tambahan, sehingga lemaknya hampir seluruhnya berasal dari ikan itu sendiri. Perkiraan gizi per porsi: energi sekitar 300 kkal, protein sekitar 29 gram, lemak sekitar 17 gram, serat sekitar 2 gram. Nilai ini perkiraan dan bergantung pada ukuran ikan.
+
+### Resep 2: Sup Kacang Merah Sayur
+
+Bahan untuk 3 porsi: 200 gram kacang merah kering yang sudah direndam semalam atau kacang merah kaleng yang dibilas, 2 buah wortel, 100 gram buncis, 2 buah tomat, 1 buah bawang bombai kecil, 3 siung bawang putih, 1 sendok makan minyak zaitun atau minyak sayur, setengah sendok teh garam, merica, dan 1 liter air. Cara membuat: tumis bawang bombai dan bawang putih hingga harum, masukkan kacang merah dan air, rebus hingga kacang empuk. Tambahkan wortel, buncis, dan tomat, masak hingga sayur matang tetapi tidak lembek, lalu bumbui garam dan merica. Sup ini kaya serat larut dan protein nabati, cocok sebagai menu makan malam ringan atau pendamping nasi porsi kecil. Perkiraan gizi per porsi: energi sekitar 280 kkal, protein sekitar 13 gram, serat sekitar 11 gram, lemak sekitar 6 gram.
+
+### Resep 3: Tumis Brokoli Jamur Tahu
+
+Bahan untuk 2 porsi: 200 gram brokoli, 150 gram jamur tiram atau jamur kancing, 150 gram tahu putih, 3 siung bawang putih, 1 sendok makan minyak, 1 sendok makan kecap asin rendah natrium bila ada, setengah sendok teh minyak wijen, dan merica. Cara membuat: panggang tahu di teflon antilengket hingga permukaannya kecokelatan tanpa digoreng rendam. Tumis bawang putih, masukkan jamur hingga layu dan airnya menyusut, lalu masukkan brokoli dan sedikit air, masak sebentar agar tetap hijau dan renyah. Campurkan tahu, kecap, minyak wijen, dan merica, aduk rata, lalu angkat. Perkiraan gizi per porsi: energi sekitar 240 kkal, protein sekitar 15 gram, serat sekitar 6 gram, lemak sekitar 13 gram yang sebagian besar tidak jenuh.
+
+### Tips Belanja dan Meal Prep
+
+Susun daftar belanja di sekitar ikan segar, ayam tanpa kulit, tahu, tempe, kacang-kacangan kering, oat, sayur berwarna, dan buah. Kacang merah dan kacang hijau kering murah dan tahan lama; rendam dan rebus dalam jumlah besar di akhir pekan, lalu simpan per porsi di freezer untuk sup dan campuran nasi. Bumbui ikan dengan rempah dan jeruk sebelum dibekukan agar tinggal dikukus atau dipanggang. Baca label makanan kemasan dan perhatikan lemak jenuh serta lemak trans per sajian, bukan hanya total kalorinya. Ganti camilan gorengan dengan buah, kacang panggang tanpa garam berlebih, atau yogurt rendah lemak. Sebagai titik awal, Anda dapat memperkirakan kebutuhan energi dan zat gizi harian dengan kalkulator di situs ini, lalu menyesuaikannya dengan kondisi Anda. Bagi mahasiswa gizi dan kesehatan masyarakat yang sedang menyusun skripsi atau mengolah data penelitian, halaman Akar Tuntas di situs ini menjelaskan layanan pendampingan yang tersedia.
+
+### Penutup
+
+Menu rendah lemak jenuh tetap bisa lezat bila ikan, kacang-kacangan, dan sayur menjadi bintangnya. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Intervensi gizi untuk pasien dengan kolesterol tinggi perlu pendampingan tenaga kesehatan, terutama bila LDL sangat tinggi, ada riwayat penyakit jantung atau stroke, diabetes, atau Anda memakai obat penurun kolesterol. Pola makan adalah pendamping terapi, bukan pengganti obat yang diresepkan dokter.`,
+        cat: 'Gizi Klinis', read: '7 menit baca', img: IMG.salmon,
+    },
+    {
+        title: 'Diet Asam Urat: Makanan yang Dibatasi dan Contoh Resep Aman',
+        excerpt: 'Asam urat tinggi berkaitan dengan purin, berat badan, dan minuman manis. Artikel ini merangkum makanan yang sebaiknya dibatasi serta tiga resep rumahan yang lebih aman untuk keseharian.',
+        content: `Serangan asam urat yang membuat sendi jempol kaki bengkak dan nyeri sering datang setelah pesta makan daging dan seafood. Asam urat adalah hasil akhir pemecahan purin, zat yang terdapat alami di banyak makanan dan juga diproduksi tubuh. Bila kadarnya terlalu tinggi dan mengkristal di sendi, terjadilah serangan gout. Makanan bukan satu-satunya penyebab, karena faktor keturunan, fungsi ginjal, berat badan, dan obat tertentu juga berperan, tetapi pola makan yang tepat membantu mengurangi frekuensi serangan. Berikut makanan yang umumnya dibatasi dan contoh resep yang lebih aman.
+
+### Prinsip Diet untuk Asam Urat
+
+Pedoman umum menyarankan membatasi makanan sangat tinggi purin, terutama jeroan seperti hati, ginjal, dan otak, serta sebagian seafood seperti kerang, udang dalam jumlah besar, dan ikan teri. Daging merah dan daging olahan sebaiknya dibatasi porsi dan frekuensinya. Alkohol, terutama bir, dan minuman berpemanis fruktosa seperti soda dan jus kemasan juga dikaitkan dengan kenaikan asam urat, sehingga sebaiknya dihindari atau sangat dibatasi. Sebaliknya, sayur, buah, biji-bijian utuh, dan produk susu rendah lemak umumnya dianggap aman; penelitian modern menunjukkan sayur yang mengandung purin seperti bayam dan kembang kol tidak perlu ditakuti berlebihan. Menjaga berat badan sehat secara bertahap dan minum air cukup juga penting, sedangkan diet sangat rendah kalori atau puasa ekstrem justru dapat memicu serangan.
+
+### Resep 1: Ayam Kukus Jahe Daun Bawang
+
+Bahan untuk 2 porsi: 250 gram dada ayam tanpa kulit, 1 ruas jahe diiris korek api, 2 batang daun bawang, 3 siung bawang putih, 1 sendok makan kecap asin rendah natrium bila ada, setengah sendok teh minyak wijen, merica, dan perasan jeruk nipis. Cara membuat: lumuri ayam dengan bawang putih cincang, merica, dan jeruk nipis, diamkan 15 menit. Kukus ayam bersama jahe sekitar 20 menit hingga matang, lalu siram kecap dan minyak wijen, taburi daun bawang. Daging unggas tanpa kulit dalam porsi wajar umumnya lebih aman daripada jeroan dan daging merah berlemak. Perkiraan gizi per porsi: energi sekitar 240 kkal, protein sekitar 37 gram, lemak sekitar 8 gram. Nilai ini perkiraan.
+
+### Resep 2: Sayur Asem Tempe dan Jagung
+
+Bahan untuk 3 porsi: 150 gram tempe, 1 buah jagung manis, 100 gram labu siam, 100 gram kacang panjang, segenggam daun melinjo, 2 buah tomat, 4 butir bawang merah, 2 siung bawang putih, 3 buah cabai merah, 1 ruas lengkuas, 2 lembar daun salam, air asam jawa, setengah sendok teh garam, dan sedikit gula bila perlu. Cara membuat: rebus air bersama bumbu halus, lengkuas, dan daun salam. Masukkan jagung dan labu siam hingga setengah empuk, lalu tempe, kacang panjang, tomat, dan daun melinjo. Bumbui air asam dan garam, masak sebentar, lalu angkat. Kuah asam segar membuat menu tanpa daging tetap terasa lengkap. Perkiraan gizi per porsi: energi sekitar 220 kkal, protein sekitar 11 gram, serat sekitar 6 gram.
+
+### Resep 3: Telur Balado Ringan dan Tumis Kangkung
+
+Bahan untuk 2 porsi: 4 butir telur, 6 buah cabai merah, 5 butir bawang merah, 2 siung bawang putih, 1 buah tomat, 1 ikat kangkung, 1 sendok makan minyak, setengah sendok teh garam, dan sedikit gula. Cara membuat: rebus telur hingga matang, kupas, lalu panggang sebentar di teflon hingga permukaannya sedikit kecokelatan sebagai pengganti menggoreng. Haluskan cabai, bawang, dan tomat, tumis dengan minyak hingga matang dan harum, bumbui, lalu masukkan telur dan aduk hingga terbalut bumbu. Tumis kangkung terpisah dengan bawang putih dan sedikit garam, masak cepat dengan api besar. Telur termasuk sumber protein yang rendah purin sehingga sering menjadi andalan menu asam urat. Perkiraan gizi per porsi: energi sekitar 300 kkal, protein sekitar 16 gram, lemak sekitar 20 gram.
+
+### Tips Belanja dan Meal Prep
+
+Isi kulkas dengan protein yang lebih aman: telur, ayam tanpa kulit, tahu, tempe, dan susu atau yogurt rendah lemak. Jadikan jeroan, kerang, dan daging merah makanan sesekali dalam porsi kecil, bukan menu mingguan. Siapkan bumbu dasar merah dan bumbu dasar putih dalam wadah kecil di freezer agar memasak sayur dan lauk tetap cepat tanpa bumbu instan. Sediakan botol air minum yang mudah terlihat untuk membantu kecukupan cairan, dan ganti soda serta teh manis dengan air putih, infused water, atau teh tawar. Catat makanan yang terasa memicu serangan pada diri Anda, karena pemicu dapat berbeda antarorang. Sebagai titik awal, Anda dapat memperkirakan kebutuhan energi dan zat gizi harian dengan kalkulator di situs ini, lalu menyesuaikannya dengan kondisi Anda. Bagi mahasiswa gizi dan kesehatan masyarakat yang sedang menyusun skripsi atau mengolah data penelitian, halaman Akar Tuntas di situs ini menjelaskan layanan pendampingan yang tersedia.
+
+### Penutup
+
+Mengelola asam urat bukan berarti berhenti makan enak, melainkan memilih protein yang lebih aman, membatasi pemicu yang jelas, dan menjaga berat badan serta hidrasi. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Intervensi gizi untuk pasien asam urat atau gout perlu pendampingan tenaga kesehatan, terutama bila serangan sering berulang, ada benjolan tofus, batu ginjal, atau gangguan fungsi ginjal. Obat penurun asam urat yang diresepkan dokter tidak boleh dihentikan hanya karena pola makan sudah diperbaiki.`,
+        cat: 'Gizi Klinis', read: '8 menit baca', img: IMG.berries,
+    },
+    {
+        title: 'Menu Tinggi Protein untuk Defisit Kalori: Resep Praktis 30 Gram Protein',
+        excerpt: 'Protein cukup membantu menjaga massa otot dan rasa kenyang saat defisit kalori. Tiga resep praktis berikut masing-masing menyediakan perkiraan 30 gram protein tanpa ribet.',
+        content: `Saat menurunkan berat badan, tujuan sebenarnya adalah mengurangi lemak sambil mempertahankan massa otot. Protein berperan besar di sini: ia membantu rasa kenyang, membutuhkan energi lebih besar untuk dicerna dibanding lemak dan karbohidrat, dan menyediakan bahan baku untuk mempertahankan otot, apalagi bila dibarengi latihan beban. Tantangannya, banyak menu diet justru kekurangan protein karena porsinya dipotong habis. Artikel ini memberi tiga resep praktis yang masing-masing menyediakan perkiraan 30 gram protein dengan energi yang tetap terkendali, cocok untuk makan siang atau malam saat defisit kalori.
+
+### Prinsip Protein saat Defisit Kalori
+
+Defisit kalori berarti asupan energi sedikit di bawah kebutuhan, bukan makan sesedikit mungkin. Pedoman umum penurunan berat badan menyarankan defisit moderat agar penurunan berlangsung bertahap dan lebih mudah dipertahankan. Di dalam defisit itu, porsi protein justru dijaga atau dinaikkan proporsinya, dengan sumber yang relatif ramping: dada ayam tanpa kulit, ikan, telur, tahu, tempe, yogurt Yunani rendah lemak, dan susu rendah lemak. Sayur dalam porsi besar menambah volume makanan dan serat sehingga piring terasa penuh walau energinya moderat. Karbohidrat tidak perlu dihilangkan; pilih sumber berserat seperti nasi merah, kentang, ubi, dan oat dengan porsi yang disesuaikan. Latihan kekuatan beberapa kali seminggu membantu memberi sinyal pada tubuh untuk mempertahankan otot.
+
+### Resep 1: Ayam Panggang Lada Hitam dan Brokoli
+
+Bahan untuk 1 porsi besar: 130 gram dada ayam tanpa kulit, 150 gram brokoli, 100 gram kentang, 2 siung bawang putih, setengah sendok teh lada hitam kasar, setengah sendok teh garam, 1 sendok teh minyak, dan perasan jeruk nipis. Cara membuat: lumuri ayam dengan bawang putih, lada hitam, garam, dan jeruk nipis, diamkan 15 menit. Panggang ayam di teflon atau air fryer hingga matang dan kecokelatan, lalu istirahatkan beberapa menit sebelum diiris agar tetap juicy. Kukus atau rebus kentang, dan tumis brokoli sebentar dengan sedikit minyak dan bawang putih. Perkiraan gizi per porsi: energi sekitar 420 kkal, protein sekitar 42 gram, karbohidrat sekitar 30 gram, serat sekitar 6 gram. Nilai ini perkiraan dan berubah mengikuti ukuran bahan.
+
+### Resep 2: Omelet Putih Telur Sayur dan Roti Gandum
+
+Bahan untuk 1 porsi: 2 butir telur utuh, 3 putih telur, 50 gram bayam, 1 buah tomat, 50 gram jamur, 30 gram keju rendah lemak parut bila suka, 1 lembar roti gandum, garam, dan merica. Cara membuat: kocok telur dan putih telur dengan garam dan merica. Tumis jamur hingga airnya menyusut, masukkan bayam dan tomat hingga layu, lalu tuang kocokan telur dan masak dengan api kecil sambil diaduk perlahan hingga setengah matang, taburi keju, lipat, dan angkat. Sajikan dengan roti gandum panggang. Kombinasi telur utuh dan putih telur memberi protein tinggi dengan lemak yang tetap terkendali. Perkiraan gizi per porsi: energi sekitar 390 kkal, protein sekitar 34 gram, karbohidrat sekitar 22 gram, serat sekitar 4 gram.
+
+### Resep 3: Bowl Tempe Tahu dan Yogurt Bumbu Kacang Ringan
+
+Bahan untuk 1 porsi: 100 gram tempe, 100 gram tahu putih, 100 gram nasi merah matang, 100 gram wortel dan timun iris, 3 sendok makan yogurt Yunani rendah lemak tanpa gula, 1 sendok teh selai kacang, 1 sendok teh kecap asin, air jeruk nipis, dan cabai bubuk. Cara membuat: potong tempe dan tahu, panggang di teflon atau air fryer hingga kecokelatan. Campur yogurt, selai kacang, kecap, jeruk nipis, dan cabai bubuk menjadi saus kental; yogurt menggantikan sebagian santan atau mayones sehingga protein naik dan energi lebih terkendali. Susun nasi merah, tempe, tahu, dan sayur dalam mangkuk, lalu siram saus. Perkiraan gizi per porsi: energi sekitar 480 kkal, protein sekitar 32 gram, karbohidrat sekitar 45 gram, serat sekitar 8 gram.
+
+### Tips Belanja dan Meal Prep
+
+Beli protein dalam jumlah mingguan lalu bagi per porsi: dada ayam, telur, ikan, tahu, dan tempe adalah pilihan yang relatif terjangkau. Marinasi ayam dengan tiga bumbu berbeda, misalnya lada hitam, bumbu kuning, dan kecap bawang, supaya menu tidak membosankan. Rebus telur dan masak nasi merah atau kentang untuk dua sampai tiga hari, potong sayur keras, dan simpan saus yogurt dalam wadah tertutup di kulkas. Timbang bahan pada awalnya untuk melatih perkiraan porsi, setelah terbiasa Anda bisa memakai ukuran tangan: protein sebesar telapak tangan, karbohidrat sebesar kepalan, dan sayur sebanyak yang diinginkan. Sebagai titik awal, Anda dapat memperkirakan kebutuhan energi dan zat gizi harian dengan kalkulator di situs ini, lalu menyesuaikannya dengan kondisi Anda. Bagi mahasiswa gizi dan kesehatan masyarakat yang sedang menyusun skripsi atau mengolah data penelitian, halaman Akar Tuntas di situs ini menjelaskan layanan pendampingan yang tersedia.
+
+### Penutup
+
+Defisit kalori yang berhasil bukan yang paling ketat, melainkan yang bisa dijalani berbulan-bulan dengan protein cukup dan makanan yang tetap nikmat. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Bila Anda memiliki diabetes, hipertensi, gangguan ginjal, riwayat gangguan makan, atau sedang hamil dan menyusui, intervensi penurunan berat badan perlu pendampingan tenaga kesehatan sebelum mengubah pola makan secara berarti.`,
+        cat: 'Diet & Metabolisme', read: '7 menit baca', img: IMG.mealprep,
+    },
+    {
+        title: 'Resep Menu Ibu Hamil Sehat: Zat Besi, Folat, dan Protein dalam Sehari',
+        excerpt: 'Contoh menu sehari untuk ibu hamil yang mengejar zat besi, folat, dan protein dari makanan rumahan: bubur kacang hijau, ayam bayam, dan ikan sayur, lengkap dengan tips keamanan pangan.',
+        content: `Selama kehamilan, kebutuhan beberapa zat gizi naik lebih besar daripada kebutuhan energi. Protein dibutuhkan untuk pertumbuhan janin dan plasenta, zat besi untuk membentuk sel darah merah ibu dan janin serta mencegah anemia, dan folat atau asam folat penting terutama pada awal kehamilan untuk pembentukan otak dan sumsum tulang belakang bayi. Kabar baiknya, ketiganya bisa dipenuhi dari makanan rumahan yang terjangkau: telur, ikan, ayam, daging tanpa lemak, tempe, tahu, kacang-kacangan, dan sayuran hijau. Artikel ini menyusun contoh menu sehari beserta resepnya, sebagai gambaran pola, bukan aturan kaku.
+
+### Prinsip Gizi Ibu Hamil
+
+Pedoman umum gizi kehamilan menekankan makan beragam dengan porsi yang naik bertahap, bukan makan dua kali lipat. Setiap hari usahakan ada makanan pokok, lauk hewani, lauk nabati, sayur, buah, dan sumber kalsium seperti susu atau yogurt yang sudah dipasteurisasi. Zat besi dari daging, ikan, dan telur diserap lebih baik daripada dari tumbuhan; penyerapan zat besi nabati dari bayam, kacang, dan tempe dapat dibantu vitamin C dari jeruk, tomat, atau jambu biji pada waktu makan yang sama. Sebaliknya, teh dan kopi kental yang diminum bersamaan dengan makanan dapat menghambat penyerapan zat besi, jadi beri jeda. Suplemen asam folat dan tablet tambah darah umumnya diberikan oleh tenaga kesehatan dan tetap perlu diminum sesuai anjuran, karena makanan saja sering belum mencukupi.
+
+### Resep 1: Bubur Kacang Hijau dan Telur Rebus untuk Sarapan
+
+Bahan untuk 2 porsi: 100 gram kacang hijau, 1 ruas jahe, 1 lembar daun pandan, 2 sendok makan gula merah atau gula pasir sesuai selera, 100 mililiter susu rendah lemak pasteurisasi sebagai pengganti santan kental, sejumput garam, dan 2 butir telur. Cara membuat: rendam kacang hijau beberapa jam atau semalam agar cepat empuk, rebus bersama jahe dan pandan hingga pecah dan lembut, masukkan gula dan garam, lalu tuang susu di akhir dan aduk tanpa mendidih lama. Sajikan hangat bersama telur rebus matang sempurna. Kacang hijau menyumbang folat dan protein nabati, telur menambah protein dan zat gizi penting lain. Perkiraan gizi per porsi: energi sekitar 350 kkal, protein sekitar 17 gram, serat sekitar 7 gram. Nilai ini perkiraan.
+
+### Resep 2: Ayam Tumis Bayam dan Wortel untuk Makan Siang
+
+Bahan untuk 2 porsi: 200 gram dada ayam tanpa kulit, 2 ikat bayam, 1 buah wortel, 3 siung bawang putih, 4 butir bawang merah, 1 sendok makan minyak, setengah sendok teh garam, merica, dan nasi secukupnya. Cara membuat: iris ayam tipis, tumis bawang hingga harum, masukkan ayam dan masak hingga berubah warna dan matang sempurna. Tambahkan wortel iris dan sedikit air, masak hingga empuk, lalu masukkan bayam terakhir dan aduk sebentar hingga layu. Bumbui garam dan merica, sajikan dengan nasi dan buah jeruk sebagai penutup untuk membantu penyerapan zat besi dari bayam. Perkiraan gizi per porsi lauk dan sayurnya: energi sekitar 300 kkal, protein sekitar 34 gram, serat sekitar 4 gram, belum termasuk nasi.
+
+### Resep 3: Sup Ikan Kembung Tomat untuk Makan Malam
+
+Bahan untuk 2 porsi: 2 ekor ikan kembung, 2 buah tomat, 100 gram kembang kol, 1 buah wortel, 3 siung bawang putih, 4 butir bawang merah, 1 ruas jahe, 1 batang serai, 2 lembar daun jeruk, garam secukupnya, air jeruk nipis, dan 700 mililiter air. Cara membuat: rebus air bersama bawang, jahe, serai, dan daun jeruk hingga harum. Masukkan wortel dan kembang kol, masak hingga setengah empuk, lalu masukkan ikan dan tomat dan masak hingga ikan matang sempurna. Bumbui garam dan akhiri dengan jeruk nipis. Ikan kembung memberi protein dan lemak omega-3 dengan harga terjangkau, dan termasuk ikan yang umumnya dianjurkan selama kehamilan dalam porsi wajar. Perkiraan gizi per porsi: energi sekitar 290 kkal, protein sekitar 29 gram, serat sekitar 3 gram.
+
+### Keamanan Pangan dan Tips Meal Prep
+
+Selama kehamilan, keamanan pangan sama pentingnya dengan kandungan gizi. Masak telur, daging, ayam, dan seafood hingga matang sempurna, hindari makanan mentah atau setengah matang, susu dan keju yang tidak dipasteurisasi, serta ikan tinggi merkuri seperti hiu dan todak. Cuci sayur dan buah hingga bersih, dan pisahkan bahan mentah dari makanan matang. Untuk meal prep, masak nasi dan lauk untuk dua hari, simpan dalam wadah tertutup di kulkas, dan panaskan hingga mengepul sebelum dimakan; makanan matang sebaiknya tidak disimpan terlalu lama. Siapkan camilan bergizi seperti buah, kacang rebus, yogurt pasteurisasi, dan susu agar ibu tidak melewatkan makan saat mual atau cepat kenyang. Sebagai titik awal, Anda dapat memperkirakan kebutuhan energi dan zat gizi harian dengan kalkulator di situs ini, lalu menyesuaikannya dengan kondisi Anda. Bagi mahasiswa gizi dan kesehatan masyarakat yang sedang menyusun skripsi atau mengolah data penelitian, halaman Akar Tuntas di situs ini menjelaskan layanan pendampingan yang tersedia.
+
+### Penutup
+
+Menu ibu hamil yang sehat pada dasarnya adalah pola makan seimbang dengan perhatian ekstra pada protein, zat besi, dan folat, ditambah suplemen sesuai anjuran tenaga kesehatan. Artikel ini bersifat edukasi umum dan bukan pengganti pemeriksaan kehamilan atau konsultasi dengan dokter kandungan, bidan, dan ahli gizi. Kehamilan berisiko, misalnya dengan anemia, diabetes, hipertensi, atau kenaikan berat badan yang tidak sesuai, memerlukan pendampingan tenaga kesehatan secara khusus, jadi tetap lakukan pemeriksaan kehamilan teratur dan sampaikan keluhan apa pun pada kunjungan Anda.`,
+        cat: 'Ibu & Anak', read: '9 menit baca', img: IMG.berries,
+    },
 ];
 
 const pillars = [
