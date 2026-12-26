@@ -384,26 +384,39 @@ const CalculatorPage = () => {
 
             <section className="mt-10 rounded-3xl border border-[#1A365D]/10 bg-white p-6 shadow-sm md:p-8" aria-label="Data dasar">
                 <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                    <label className="block">
+                    <div className="block">
                         <span className="text-sm font-medium text-[#1A365D]/80">Jenis kelamin</span>
-                        <select value={sex} onChange={(e) => setSex(e.target.value)} className="mt-1 w-full rounded-xl border border-[#1A365D]/15 px-4 py-2.5 text-[#1A365D] outline-none ring-[#319795]/40 focus:ring-2">
-                            <option value="pria">Pria</option>
-                            <option value="wanita">Wanita</option>
-                        </select>
-                    </label>
+                        <div className="mt-1 grid grid-cols-2 gap-2" role="group" aria-label="Jenis kelamin">
+                            {[['pria', 'Pria'], ['wanita', 'Wanita']].map(([value, label]) => (
+                                <button key={value} type="button" onClick={() => setSex(value)} aria-pressed={sex === value}
+                                    className={`rounded-xl border px-4 py-2.5 text-sm font-semibold transition-all active:scale-[0.97] ${sex === value ? 'border-[#319795] bg-[#319795] text-white shadow-md shadow-[#319795]/25' : 'border-[#1A365D]/15 bg-white text-[#1A365D]/70 hover:border-[#319795]/50 hover:text-[#319795]'}`}>
+                                    {label}
+                                </button>
+                            ))}
+                        </div>
+                    </div>
                     <NumberField label="Usia" value={age} onChange={setAge} suffix="tahun" min="1" max="120" step="1" />
                     <NumberField label="Berat badan" value={weight} onChange={setWeight} suffix="kg" min="1" max="500" />
                     <NumberField label="Tinggi badan" value={height} onChange={setHeight} suffix="cm" min="50" max="250" />
-                    <label className="block sm:col-span-2">
+                    <div className="block sm:col-span-2 lg:col-span-3">
                         <span className="text-sm font-medium text-[#1A365D]/80">Tingkat aktivitas harian</span>
-                        <select value={activity} onChange={(e) => setActivity(e.target.value)} className="mt-1 w-full rounded-xl border border-[#1A365D]/15 px-4 py-2.5 text-[#1A365D] outline-none ring-[#319795]/40 focus:ring-2">
-                            <option value="1.2">Sangat ringan — kerja duduk, jarang olahraga</option>
-                            <option value="1.375">Ringan — olahraga 1–3 hari/minggu</option>
-                            <option value="1.55">Sedang — olahraga 3–5 hari/minggu</option>
-                            <option value="1.725">Berat — olahraga 6–7 hari/minggu</option>
-                            <option value="1.9">Sangat berat — atlet / kerja fisik berat</option>
-                        </select>
-                    </label>
+                        <div className="mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-5" role="group" aria-label="Tingkat aktivitas harian">
+                            {[
+                                ['1.2', 'Sangat ringan', 'Kerja duduk, jarang olahraga'],
+                                ['1.375', 'Ringan', 'Olahraga 1–3 hari/minggu'],
+                                ['1.55', 'Sedang', 'Olahraga 3–5 hari/minggu'],
+                                ['1.725', 'Berat', 'Olahraga 6–7 hari/minggu'],
+                                ['1.9', 'Sangat berat', 'Atlet / kerja fisik berat'],
+                            ].map(([value, label, desc]) => (
+                                <button key={value} type="button" onClick={() => setActivity(value)} aria-pressed={activity === value}
+                                    className={`rounded-2xl border p-3.5 text-left transition-all active:scale-[0.97] ${activity === value ? 'border-[#319795] bg-[#319795] text-white shadow-md shadow-[#319795]/25' : 'border-[#1A365D]/15 bg-white text-[#1A365D] hover:border-[#319795]/50'}`}>
+                                    <span className="block text-sm font-semibold">{label}</span>
+                                    <span className={`mt-0.5 block text-xs leading-snug ${activity === value ? 'text-white/85' : 'text-[#1A365D]/55'}`}>{desc}</span>
+                                </button>
+                            ))}
+                        </div>
+                        <p className="mt-2 text-xs text-[#1A365D]/55" role="status">Aktivitas terpilih langsung mengubah hasil Kebutuhan Kalori (TDEE) di bawah.</p>
+                    </div>
                 </div>
             </section>
 
