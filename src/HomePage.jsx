@@ -608,6 +608,140 @@ Daftar komposisi disusun dari bahan terbanyak ke paling sedikit, sehingga tiga b
 Membaca label informasi nilai gizi adalah keterampilan kecil dengan dampak besar: periksa takaran saji dan jumlah sajian, gunakan persen AKG sebagai pembanding, lalu nilai gula, natrium, dan lemak jenuh sebelum percaya pada klaim di depan kemasan. Dengan kebiasaan ini, memilih produk yang lebih sehat menjadi keputusan berdasarkan angka, bukan slogan. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Bila Anda memiliki diabetes, hipertensi, penyakit ginjal, atau kondisi lain yang memerlukan pembatasan gula, natrium, atau zat gizi tertentu, target harian Anda sebaiknya ditentukan bersama tenaga kesehatan.`,
         cat: 'Nutrisi Harian', read: '7 menit baca', img: IMG.berries,
     },
+    {
+        title: 'Berapa Kalori Kopi Susu Gula Aren? Rincian dan Cara Membuatnya Lebih Ringan',
+        excerpt: 'Kopi susu gula aren segelas bisa menyumbang kalori setara camilan besar. Berikut rincian perkiraan kalorinya, sumber gulanya, dan cara memesan versi yang lebih ringan tanpa kehilangan rasa.',
+        content: `Kopi susu gula aren adalah salah satu minuman kekinian paling populer di Indonesia, dan juga salah satu yang kalorinya paling sering diremehkan. Karena bentuknya cair, banyak orang menganggapnya sekadar minuman pendamping, padahal segelas kopi susu manis dengan susu full cream dan sirup gula aren dapat menyumbang energi yang setara dengan camilan padat. Artikel ini merinci perkiraan kalori kopi susu gula aren, dari mana saja kalori itu berasal, dan bagaimana cara memesan atau membuatnya di rumah dalam versi yang lebih ringan. Semua angka di bawah adalah perkiraan umum karena resep tiap kedai berbeda.
+
+### Rincian Perkiraan Kalori per Gelas
+
+Untuk gelas ukuran reguler sekitar 350 sampai 400 mililiter, kopi susu gula aren umumnya diperkirakan mengandung sekitar 250 sampai 400 kkal, tergantung takaran sirup, jenis susu, dan ada tidaknya krimer tambahan. Komponen terbesarnya bukan kopinya, melainkan gula aren cair dan susu. Sirup gula aren yang dituang bebas bisa mencapai beberapa sendok makan, dan setiap sendok makan gula menyumbang perkiraan 50 sampai 60 kkal. Susu full cream menambah lemak dan kalori, sedangkan krimer nabati atau susu kental manis yang kadang ditambahkan membuat angkanya naik lebih jauh. Sebagai pembanding, kopi hitam tanpa gula kalorinya mendekati nol, dan kopi susu tanpa gula dengan susu rendah lemak umumnya jauh lebih ringan. Untuk melihat seberapa besar sumbangan segelas kopi terhadap kebutuhan energi harian Anda, hitung dulu kebutuhan Anda di /kalkulator.
+
+### Kenapa Gula Cair Lebih Mudah Berlebihan
+
+Kalori dari minuman manis cenderung tidak memberi rasa kenyang sebesar makanan padat dengan kalori yang sama, sehingga total asupan harian mudah bertambah tanpa terasa. Gula cair juga diserap lebih cepat, yang pada sebagian orang memicu rasa lapar kembali tidak lama setelah minum. Bila kebiasaan ini terjadi setiap hari, tambahan beberapa ratus kkal per hari dapat menghambat penurunan berat badan, bahkan bila makanan utama sudah diatur. Prinsip defisit yang aman dibahas pada /artikel/cara-menghitung-defisit-kalori-yang-aman-untuk-turun-berat-badan. Membaca kandungan gula pada minuman kemasan juga bisa dilatih dengan panduan /artikel/cara-membaca-label-informasi-nilai-gizi-akg-gula-dan-natrium.
+
+### Cara Memesan Versi Lebih Ringan
+
+Beberapa penyesuaian sederhana dapat memangkas kalori cukup besar tanpa menghilangkan kenikmatan. Pertama, minta level gula seperempat atau setengah dari takaran biasa; lidah biasanya beradaptasi dalam beberapa hari. Kedua, pilih susu rendah lemak atau susu segar tanpa krimer tambahan, dan hindari tambahan susu kental manis. Ketiga, pilih ukuran gelas terkecil dan jadikan kopi manis sebagai selingan beberapa kali seminggu, bukan kewajiban harian. Keempat, bila ingin rasa manis tetap terasa, minta es lebih sedikit agar minuman tidak cepat encer dan Anda tidak tergoda menambah sirup. Di rumah, Anda bisa membuat versi sendiri dengan kopi tubruk atau espresso, susu rendah lemak, dan gula aren yang ditakar satu sendok teh sampai satu sendok makan, sehingga takarannya terkendali.
+
+### Kafein dan Waktu Minum
+
+Selain kalori, perhatikan kafeinnya. Segelas kopi susu umumnya mengandung kafein yang cukup untuk mengganggu tidur bila diminum sore atau malam hari pada orang yang sensitif. Tidur yang kurang dapat memengaruhi nafsu makan keesokan harinya. Bila Anda hamil, menyusui, memiliki gangguan lambung, kecemasan, atau sedang mengonsumsi obat tertentu, batas kafein yang aman perlu dibicarakan dengan tenaga kesehatan. Untuk lambung yang sensitif, makanan dan minuman pemicu dibahas pada /artikel/makanan-untuk-gerd-dan-asam-lambung-yang-aman-dan-yang-memicu-kambuh.
+
+### Penutup
+
+Kopi susu gula aren tidak harus dilarang, tetapi perlu dihitung sebagai bagian dari asupan harian, bukan dianggap nol kalori. Dengan mengurangi level gula, memilih susu yang lebih ringan, dan mengatur frekuensinya, Anda tetap bisa menikmatinya sambil menjaga target berat badan. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Bila Anda memiliki diabetes atau kondisi yang memerlukan pembatasan gula, takaran gula yang aman sebaiknya ditentukan bersama tenaga kesehatan yang menangani Anda.`,
+        cat: 'Nutrisi Harian', read: '6 menit baca', img: IMG.hero,
+    },
+    {
+        title: 'Diet untuk PCOS: Pola Makan yang Membantu Mengelola Gejala',
+        excerpt: 'PCOS berkaitan erat dengan resistensi insulin, sehingga pola makan berperan besar dalam pengelolaannya. Berikut prinsip diet PCOS, makanan yang dianjurkan dan dibatasi, serta contoh menu sehari.',
+        content: `Sindrom ovarium polikistik atau PCOS adalah gangguan hormonal yang cukup sering dialami perempuan usia reproduksi, dengan gejala seperti haid tidak teratur, jerawat, pertumbuhan rambut berlebih, dan kesulitan menurunkan berat badan. Pada banyak penderita, PCOS berkaitan dengan resistensi insulin, yaitu kondisi ketika tubuh membutuhkan insulin lebih banyak untuk mengendalikan gula darah. Karena kaitan inilah pola makan menjadi salah satu pilar pengelolaan PCOS, berdampingan dengan aktivitas fisik, tidur yang cukup, dan pengobatan dari dokter bila diperlukan. Artikel ini membahas prinsip diet PCOS secara umum sebagai edukasi, bukan sebagai pengganti penanganan medis.
+
+### Prinsip Utama: Kendalikan Lonjakan Gula Darah
+
+Tujuan utama pola makan PCOS adalah menjaga gula darah dan insulin tetap stabil. Caranya adalah memilih karbohidrat berserat tinggi dengan indeks glikemik lebih rendah, selalu memasangkan karbohidrat dengan protein dan lemak sehat, serta membatasi gula tambahan dan makanan ultra-proses. Contoh karbohidrat yang lebih bersahabat antara lain nasi merah, oat, kentang dengan kulit, ubi, jagung, dan roti gandum utuh, dengan porsi yang disesuaikan kebutuhan energi. Perbandingan nasi putih dan nasi merah dibahas pada /artikel/kalori-nasi-putih-vs-nasi-merah-mana-yang-lebih-baik-untuk-diet. Protein yang cukup juga membantu rasa kenyang dan menjaga massa otot; cara memperkirakan kebutuhannya ada pada /artikel/berapa-kebutuhan-protein-harian-anda-panduan-per-berat-badan.
+
+### Makanan yang Dianjurkan
+
+Sayuran beragam warna, buah utuh, kacang-kacangan, ikan berlemak seperti kembung dan salmon, telur, ayam tanpa kulit, tempe, tahu, dan yogurt plain umumnya menjadi fondasi menu PCOS yang baik. Lemak sehat dari minyak zaitun, alpukat, dan kacang-kacangan dalam porsi wajar membantu kenyang lebih lama. Makanan kaya serat membantu memperlambat penyerapan gula dan mendukung kesehatan usus. Bila Anda juga ingin menurunkan berat badan, penurunan yang bertahap dan berkelanjutan lebih dianjurkan daripada diet ekstrem; kerangkanya dibahas pada /artikel/cara-menghitung-defisit-kalori-yang-aman-untuk-turun-berat-badan, dan kebutuhan energi awal dapat diperkirakan di /kalkulator.
+
+### Makanan yang Sebaiknya Dibatasi
+
+Minuman manis, teh dan kopi bergula tinggi, kue, biskuit, sereal manis, serta makanan ultra-proses sebaiknya dibatasi karena mudah menaikkan gula darah dan insulin. Karbohidrat olahan dalam porsi besar tanpa pendamping protein juga sebaiknya dikurangi. Bukan berarti makanan tersebut haram selamanya, tetapi frekuensi dan porsinya perlu diatur agar pola makan keseluruhan tetap mendukung pengelolaan gejala. Membaca label kemasan membantu mengenali gula tersembunyi; panduannya ada pada /artikel/cara-membaca-label-informasi-nilai-gizi-akg-gula-dan-natrium.
+
+### Contoh Menu Sehari
+
+Sebagai gambaran umum, sarapan dapat berupa oat dengan yogurt plain, pisang, dan kacang. Makan siang dapat berupa nasi merah, ikan kembung panggang, tumis buncis wortel, dan lalapan. Camilan sore dapat berupa buah atau telur rebus. Makan malam dapat berupa sup ayam sayur dengan kentang, atau tempe dan tahu bacem ringan dengan sayur bening. Porsi tiap orang berbeda menurut berat badan, aktivitas, dan kondisi medis, sehingga contoh ini adalah pola, bukan resep baku. Untuk mahasiswa gizi yang mendalami intervensi diet, layanan pendampingan dan olah data tersedia di /akar-tuntas.
+
+### Penutup
+
+Diet PCOS pada dasarnya adalah pola makan seimbang yang menekankan serat, protein cukup, karbohidrat berkualitas, dan pembatasan gula tambahan, dijalankan konsisten dalam jangka panjang. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Diagnosis dan pengobatan PCOS, termasuk obat untuk haid, kesuburan, atau gula darah, harus ditentukan oleh dokter yang memeriksa Anda, dan pola makan sebaiknya disesuaikan bersama tenaga kesehatan.`,
+        cat: 'Diet & Metabolisme', read: '7 menit baca', img: IMG.berries,
+    },
+    {
+        title: 'Gizi Lansia untuk Mencegah Sarkopenia: Protein, Vitamin D, dan Latihan',
+        excerpt: 'Massa dan kekuatan otot menurun seiring usia, tetapi sarkopenia dapat diperlambat. Berikut kebutuhan protein lansia, peran vitamin D dan kalsium, serta contoh menu ramah lansia.',
+        content: `Sarkopenia adalah penurunan massa dan kekuatan otot yang terjadi seiring bertambahnya usia. Kondisi ini membuat lansia lebih mudah lelah, sulit bangkit dari kursi, berisiko jatuh, dan lebih lama pulih setelah sakit. Kabar baiknya, sarkopenia bukan takdir yang tidak bisa diubah: asupan protein yang cukup, vitamin D dan kalsium yang memadai, serta latihan kekuatan yang teratur dapat memperlambat bahkan memperbaiki kondisi otot lansia. Artikel ini membahas prinsip gizi lansia untuk mencegah sarkopenia sebagai edukasi umum bagi keluarga dan pendamping.
+
+### Protein: Kebutuhan Lansia Justru Lebih Tinggi
+
+Banyak keluarga mengira lansia cukup makan sedikit, padahal kebutuhan protein per kilogram berat badan pada lansia umumnya lebih tinggi daripada dewasa muda karena tubuh lansia kurang efisien memanfaatkan protein untuk membangun otot. Sebagai perkiraan umum dalam literatur gizi, lansia sehat sering dianjurkan mengonsumsi protein sekitar 1,0 sampai 1,2 gram per kilogram berat badan per hari, dan dapat lebih tinggi pada kondisi sakit atau pemulihan, dengan penyesuaian oleh tenaga kesehatan. Sumber protein yang mudah dikunyah dan dicerna antara lain telur, ikan, ayam suwir, tempe, tahu, susu, dan yogurt. Membagi protein merata di tiga waktu makan umumnya lebih baik daripada menumpuknya di satu waktu makan. Cara memperkirakan kebutuhan protein dibahas pada /artikel/berapa-kebutuhan-protein-harian-anda-panduan-per-berat-badan, dan kebutuhan energi awal dapat dicek di /kalkulator.
+
+### Vitamin D, Kalsium, dan Kesehatan Tulang
+
+Otot dan tulang bekerja sebagai satu kesatuan. Vitamin D membantu penyerapan kalsium dan berperan dalam fungsi otot, sedangkan kalsium menjaga kepadatan tulang. Sumber kalsium antara lain susu dan produknya, ikan kecil yang dimakan dengan tulangnya, tahu yang dibuat dengan garam kalsium, dan sayuran hijau. Vitamin D diperoleh dari paparan sinar matahari yang wajar, ikan berlemak, telur, dan makanan terfortifikasi. Bila dicurigai kekurangan vitamin D, pemeriksaannya melalui tes darah dan suplementasinya sebaiknya atas anjuran dokter, bukan dosis coba-coba.
+
+### Energi Cukup dan Cairan
+
+Lansia yang makan terlalu sedikit akan kehilangan otot lebih cepat karena tubuh memecah protein otot untuk energi. Karena itu, total energi harian perlu cukup, dengan karbohidrat dan lemak sehat sebagai sumber tenaga agar protein dapat dipakai untuk otot. Rasa haus pada lansia sering menurun, sehingga minum perlu dijadwalkan, bukan menunggu haus, kecuali bila ada pembatasan cairan dari dokter karena penyakit jantung atau ginjal. Menu lunak atau cincang dapat membantu lansia dengan masalah gigi dan menelan, tetapi perubahan tekstur karena gangguan menelan harus dinilai tenaga kesehatan.
+
+### Latihan Kekuatan Sederhana
+
+Gizi saja tidak cukup tanpa rangsangan gerak. Latihan kekuatan ringan seperti bangkit-duduk dari kursi, jalan kaki teratur, dan latihan dengan botol air sebagai beban dapat membantu mempertahankan otot, disesuaikan dengan kemampuan dan keamanan lansia. Kombinasi protein cukup dan latihan kekuatan umumnya memberi hasil lebih baik daripada salah satunya saja. Makanan sebelum dan sesudah aktivitas dibahas pada /artikel/makanan-sebelum-dan-sesudah-olahraga-panduan-protein-dan-karbohidrat.
+
+### Contoh Menu Sehari Ramah Lansia
+
+Sarapan dapat berupa bubur oat susu dengan telur rebus dan pisang. Makan siang dapat berupa nasi lembut, ikan kembung kukus, sayur bening bayam jagung, dan tempe bacem. Camilan dapat berupa yogurt plain atau susu. Makan malam dapat berupa sup ayam wortel kentang dengan tahu. Porsi disesuaikan dengan berat badan, penyakit penyerta, dan kemampuan makan masing-masing lansia.
+
+### Penutup
+
+Mencegah sarkopenia bertumpu pada protein yang cukup dan terbagi rata, energi dan cairan yang memadai, vitamin D dan kalsium yang tercukupi, serta latihan kekuatan yang aman dan teratur. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Lansia dengan penyakit ginjal, diabetes, gangguan menelan, atau penurunan berat badan yang tidak disengaja perlu penilaian langsung oleh tenaga kesehatan sebelum mengubah pola makannya.`,
+        cat: 'Gizi Masyarakat', read: '7 menit baca', img: IMG.salmon,
+    },
+    {
+        title: 'Probiotik vs Prebiotik: Perbedaan, Sumber Makanan, dan Manfaatnya',
+        excerpt: 'Probiotik dan prebiotik sering tertukar, padahal perannya berbeda dan saling melengkapi. Berikut perbedaan keduanya, sumber makanan alaminya, dan kapan suplemen perlu dipertimbangkan.',
+        content: `Istilah probiotik dan prebiotik makin sering muncul pada label yogurt, minuman fermentasi, dan suplemen kesehatan usus. Keduanya berkaitan dengan mikrobioma usus, yaitu komunitas mikroorganisme yang hidup di saluran pencernaan dan berperan dalam pencernaan, kekebalan, dan metabolisme. Meski namanya mirip, probiotik dan prebiotik adalah dua hal berbeda yang bekerja saling melengkapi. Artikel ini menjelaskan perbedaannya, sumber makanan alaminya, dan hal yang perlu diperhatikan sebelum membeli suplemen.
+
+### Apa Itu Probiotik
+
+Probiotik adalah mikroorganisme hidup, terutama bakteri baik dari kelompok Lactobacillus dan Bifidobacterium, yang bila dikonsumsi dalam jumlah cukup memberi manfaat bagi kesehatan. Sumber makanan probiotik yang umum antara lain yogurt dengan kultur hidup, kefir, tempe, kimchi, acar fermentasi, dan minuman fermentasi tertentu. Perlu dicatat, tidak semua makanan fermentasi otomatis mengandung probiotik hidup dalam jumlah berarti, karena proses pemanasan setelah fermentasi dapat mematikan mikroorganismenya. Manfaat probiotik bersifat spesifik menurut strain dan kondisi, misalnya membantu sebagian kasus diare terkait antibiotik, sehingga klaim umum bahwa semua probiotik menyembuhkan semua masalah usus perlu disikapi kritis.
+
+### Apa Itu Prebiotik
+
+Prebiotik adalah komponen makanan, terutama serat tertentu, yang tidak dicerna manusia tetapi menjadi makanan bagi bakteri baik di usus besar. Contohnya inulin dan fruktooligosakarida pada bawang, bawang putih, pisang yang belum terlalu matang, oat, asparagus, dan kacang-kacangan, serta pati resisten pada nasi atau kentang yang dimasak lalu didinginkan. Dengan memberi makan bakteri baik, prebiotik membantu bakteri tersebut menghasilkan asam lemak rantai pendek yang mendukung kesehatan dinding usus. Berbeda dengan probiotik yang menambahkan mikroorganisme, prebiotik memberi makan mikroorganisme yang sudah ada.
+
+### Keduanya Bekerja Bersama
+
+Pola makan yang mendukung mikrobioma umumnya menggabungkan keduanya: makanan fermentasi sebagai sumber probiotik dan makanan kaya serat beragam sebagai sumber prebiotik. Keragaman tanaman dalam menu mingguan, misalnya sayuran, buah, kacang-kacangan, dan biji-bijian yang bervariasi, adalah strategi sederhana yang sering dianjurkan. Sebaliknya, pola makan tinggi makanan ultra-proses dan rendah serat dapat mengurangi keragaman bakteri usus; dampaknya dibahas pada /artikel/dampak-konsumsi-ultra-processed-food-upf-terhadap-mikrobioma-usus. Menyusun menu berserat tinggi yang praktis dapat dibantu panduan /artikel/panduan-menyusun-menu-isi-piringku-porsi-tepat-tanpa-timbangan.
+
+### Perlukah Suplemen Probiotik
+
+Bagi orang sehat, makanan umumnya cukup dan suplemen probiotik tidak selalu diperlukan. Suplemen dapat dipertimbangkan pada kondisi tertentu atas saran tenaga kesehatan, misalnya selama atau setelah penggunaan antibiotik. Pilih produk dengan strain dan jumlah koloni yang tercantum jelas, perhatikan tanggal kedaluwarsa dan cara penyimpanan, dan waspadai klaim berlebihan. Pada orang dengan kekebalan sangat lemah, penyakit kritis, atau kateter vena sentral, probiotik dapat berisiko dan hanya boleh digunakan atas pengawasan dokter. Keluhan pencernaan yang menetap, darah pada tinja, atau penurunan berat badan tanpa sebab jelas perlu diperiksa, bukan diobati sendiri dengan suplemen.
+
+### Penutup
+
+Probiotik adalah bakteri baiknya, prebiotik adalah makanannya, dan keduanya paling baik diperoleh dari pola makan beragam yang kaya serat dan menyertakan makanan fermentasi. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Bila Anda memiliki gangguan pencernaan yang menetap atau kondisi kekebalan tertentu, diskusikan penggunaan probiotik dan perubahan pola makan dengan tenaga kesehatan yang menangani Anda.`,
+        cat: 'Kesehatan Pencernaan', read: '6 menit baca', img: IMG.grains,
+    },
+    {
+        title: 'Kekurangan Vitamin D: Gejala, Penyebab, dan Sumber Makanan Terbaik',
+        excerpt: 'Kekurangan vitamin D sering tidak bergejala jelas padahal berdampak pada tulang dan otot. Berikut gejala yang perlu diwaspadai, kelompok berisiko, dan sumber makanan serta sinar matahari yang aman.',
+        content: `Vitamin D dikenal sebagai vitamin sinar matahari karena tubuh dapat memproduksinya di kulit saat terpapar sinar ultraviolet. Vitamin ini berperan penting dalam penyerapan kalsium, kesehatan tulang dan gigi, serta fungsi otot dan kekebalan. Meski Indonesia berada di daerah tropis, kekurangan vitamin D tetap dapat terjadi, terutama pada orang yang jarang beraktivitas di luar ruangan, selalu tertutup pakaian atau tabir surya, dan asupan makanannya rendah vitamin D. Artikel ini membahas gejala, penyebab, dan sumber vitamin D sebagai edukasi umum.
+
+### Gejala Kekurangan Vitamin D
+
+Kekurangan vitamin D ringan sering tidak menimbulkan gejala yang khas. Bila berlanjut, keluhan yang dapat muncul antara lain nyeri tulang, nyeri atau lemah otot, mudah lelah, dan pada anak dapat mengganggu pertumbuhan tulang. Pada orang dewasa, kekurangan berat dalam jangka panjang dapat menyebabkan osteomalasia, yaitu pelunakan tulang, dan meningkatkan risiko osteoporosis serta patah tulang. Karena gejalanya tidak spesifik, kepastian kekurangan vitamin D hanya dapat ditegakkan melalui pemeriksaan kadar vitamin D dalam darah yang diinterpretasikan dokter bersama kondisi klinis Anda.
+
+### Kelompok yang Berisiko
+
+Risiko kekurangan lebih tinggi pada orang yang bekerja di dalam ruangan sepanjang hari, lansia, orang dengan kulit lebih gelap yang membutuhkan paparan lebih lama untuk produksi yang sama, orang dengan obesitas, serta penderita gangguan penyerapan lemak seperti penyakit celiac atau penyakit radang usus. Bayi yang hanya menerima ASI dan jarang terpapar matahari juga termasuk kelompok yang perlu perhatian. Pada lansia, vitamin D berkaitan dengan kekuatan otot dan risiko jatuh; kaitannya dengan sarkopenia dibahas pada /artikel/gizi-lansia-untuk-mencegah-sarkopenia-protein-vitamin-d-dan-latihan.
+
+### Sumber Makanan Vitamin D
+
+Sumber makanan vitamin D yang baik antara lain ikan berlemak seperti salmon, makarel, sarden, dan ikan kembung, kuning telur, hati, serta makanan terfortifikasi seperti susu dan sereal tertentu. Jumlah vitamin D dari makanan umumnya terbatas, sehingga kombinasi makanan dan paparan matahari yang wajar adalah strategi utama bagi kebanyakan orang. Paparan matahari sebaiknya singkat dan teratur pada pagi atau sore hari dengan tetap melindungi kulit dari terbakar; durasi yang tepat berbeda menurut warna kulit, musim, dan lokasi, dan berjemur berlebihan meningkatkan risiko kerusakan kulit. Untuk kebutuhan gizi harian secara umum, Anda dapat memperkirakan kebutuhan energi di /kalkulator dan membaca label fortifikasi dengan panduan /artikel/cara-membaca-label-informasi-nilai-gizi-akg-gula-dan-natrium.
+
+### Suplemen: Kapan dan Bagaimana
+
+Suplemen vitamin D bermanfaat bila memang terbukti kurang atau berisiko tinggi, tetapi dosisnya sebaiknya ditentukan tenaga kesehatan berdasarkan hasil pemeriksaan. Mengonsumsi dosis besar tanpa pengawasan dalam jangka panjang dapat menyebabkan kelebihan vitamin D dengan gejala mual, muntah, haus berlebihan, dan gangguan ginjal. Karena itu, hindari mengikuti dosis dari media sosial tanpa pemeriksaan. Bila Anda sedang hamil, menyusui, atau mengonsumsi obat tertentu, konsultasikan dulu sebelum memakai suplemen apa pun. Untuk mahasiswa yang meneliti status vitamin D atau zat gizi mikro lain, pendampingan metodologi dan olah data tersedia di /akar-tuntas.
+
+### Penutup
+
+Kekurangan vitamin D sering tersembunyi, tetapi dapat dicegah dengan paparan matahari yang wajar, makanan sumber vitamin D, dan pemeriksaan bila berisiko atau bergejala. Artikel ini bersifat edukasi umum dan bukan pengganti konsultasi dengan dokter atau ahli gizi. Diagnosis dan dosis suplemen vitamin D harus ditentukan oleh dokter berdasarkan pemeriksaan Anda.`,
+        cat: 'Micronutrients', read: '6 menit baca', img: IMG.author,
+    },
 ];
 
 const pillars = [
